@@ -1,0 +1,128 @@
+{
+  "brand": {
+    "name": "Energy Genius",
+    "tagline": "Arrêtez de deviner. Décidez juste avant de dépenser."
+  },
+  "nav": {
+    "home": "Accueil",
+    "how": "Comment ça marche",
+    "pricing": "Tarifs",
+    "checkout": "Paiement",
+    "questionnaire": "Questionnaire",
+    "report": "Aperçu rapport",
+    "partners": "Partenaires",
+    "testimonials": "Témoignages",
+    "contact": "Contact",
+    "legal": "Mentions légales"
+  },
+  "cta": {
+    "getReport": "Obtenir mon rapport énergie",
+    "startNow": "Commencer",
+    "talkWhatsApp": "Discuter sur WhatsApp",
+    "becomePartner": "Devenir partenaire",
+    "seeDetails": "Voir détails"
+  },
+  "home": {
+    "heroTitle": "Prenez la bonne décision énergie avant d’acheter quoi que ce soit.",
+    "heroSubtitle": "Intelligence énergétique indépendante pour l’Afrique du Sud. Recommandation claire, fourchette budget réaliste, checklist pour comparer les devis.",
+    "value1Title": "Conseil indépendant",
+    "value1Text": "Nous ne vendons pas d’équipements. Notre produit, c’est la clarté.",
+    "value2Title": "Réalité du délestage",
+    "value2Text": "Stages, réalité batterie, dimensionnement onduleur, coûts cachés — intégrés.",
+    "value3Title": "Rapide + bilingue",
+    "value3Text": "Anglais & français avec auto-détection. Livré après paiement + questionnaire."
+  },
+  "video": {
+    "title": "Présentation vidéo",
+    "placeholder": "Remplacez ce placeholder par un embed YouTube/Vimeo. Pensé pour le trafic pub."
+  },
+  "pricing": {
+    "title": "Tarifs simples. Livrables clairs.",
+    "subtitle": "Choisissez votre profil. Payez une fois. Recevez un rapport décisionnel.",
+    "planHome": "Maison",
+    "planSME": "PME",
+    "planClinic": "Clinique / forte charge",
+    "homePrice": "2 500 ZAR",
+    "smePrice": "9 500 ZAR",
+    "clinicPrice": "22 000 ZAR",
+    "homeBullets": [
+      "Estimation de charge + usage",
+      "Recommandation (onduleur/batterie/solaire)",
+      "Fourchette budget + risques",
+      "Checklist questions installateur"
+    ],
+    "smeBullets": [
+      "Tout ce qui est inclus en Maison",
+      "Logique continuité activité",
+      "Plan circuits critiques",
+      "ROI + checklist achat"
+    ],
+    "clinicBullets": [
+      "Tout ce qui est inclus en PME",
+      "Scénarios redondance",
+      "Template heat-map charges critiques",
+      "Résumé exécutif"
+    ]
+  },
+  "how": {
+    "title": "Comment ça marche",
+    "steps": [
+      {
+        "t": "Paiement sécurisé",
+        "d": "Paiement via PayFast (Afrique du Sud) et confirmation."
+      },
+      {
+        "t": "Questionnaire",
+        "d": "Appareils, habitudes, contraintes, direction budgétaire."
+      },
+      {
+        "t": "Génération du rapport",
+        "d": "Analyse structurée : recommandation + budget + ROI."
+      },
+      {
+        "t": "Livraison",
+        "d": "Email. Notification WhatsApp optionnelle."
+      }
+    ]
+  },
+  "checkout": {
+    "title": "Paiement sécurisé",
+    "subtitle": "PayFast (placeholder). Ensuite, questionnaire.",
+    "payBtn": "Continuer vers PayFast"
+  },
+  "success": {
+    "title": "Paiement confirmé",
+    "subtitle": "Étape suivante : compléter le questionnaire.",
+    "go": "Démarrer le questionnaire"
+  },
+  "questionnaire": {
+    "title": "Questionnaire énergie",
+    "subtitle": "Répondez honnêtement. Le rapport dépend de vos entrées.",
+    "submit": "Envoyer"
+  },
+  "report": {
+    "title": "Aperçu du rapport",
+    "subtitle": "Format aperçu. Rapport final après paiement + questionnaire."
+  },
+  "testimonials": {
+    "title": "Témoignages",
+    "subtitle": "Les premiers utilisateurs racontent ce que la clarté a changé."
+  },
+  "partners": {
+    "title": "Revendeurs & ambassadeurs",
+    "subtitle": "Gagnez des commissions en recommandant Energy Genius.",
+    "apply": "Candidater"
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Questions? Partenariats? Écrivez-nous.",
+    "send": "Envoyer"
+  },
+  "legal": {
+    "title": "Mentions légales",
+    "disclaimer": "Energy Genius fournit des informations éducatives et de conseil. Consultez des professionnels qualifiés pour l’installation et la conformité."
+  },
+  "common": {
+    "language": "Langue"
+  }
+}

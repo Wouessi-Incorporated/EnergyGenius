@@ -1,0 +1,128 @@
+{
+  "brand": {
+    "name": "Energy Genius",
+    "tagline": "Stop guessing. Decide right before you spend."
+  },
+  "nav": {
+    "home": "Home",
+    "how": "How it works",
+    "pricing": "Pricing",
+    "checkout": "Checkout",
+    "questionnaire": "Questionnaire",
+    "report": "Report preview",
+    "partners": "Partners",
+    "testimonials": "Testimonials",
+    "contact": "Contact",
+    "legal": "Legal"
+  },
+  "cta": {
+    "getReport": "Get your Energy Report",
+    "startNow": "Start now",
+    "talkWhatsApp": "Chat on WhatsApp",
+    "becomePartner": "Become a partner",
+    "seeDetails": "See details"
+  },
+  "home": {
+    "heroTitle": "Make the right energy decision before you buy anything.",
+    "heroSubtitle": "Independent energy intelligence for South Africa. We convert your context into a clear recommendation, realistic budget band, and a checklist to compare installer quotes.",
+    "value1Title": "Independent advice",
+    "value1Text": "We do not sell equipment. Our only product is clarity.",
+    "value2Title": "Load-shedding reality",
+    "value2Text": "Stage changes, battery reality, inverter sizing, hidden costs — built into the logic.",
+    "value3Title": "Fast + bilingual",
+    "value3Text": "English & French with auto-detect. Delivered within SLA after payment + questionnaire."
+  },
+  "video": {
+    "title": "Video presentation",
+    "placeholder": "Replace this placeholder with your YouTube/Vimeo embed. Designed for ad traffic landing."
+  },
+  "pricing": {
+    "title": "Simple pricing. Clear deliverables.",
+    "subtitle": "Choose your profile. Pay once. Receive a decision-grade report.",
+    "planHome": "Home",
+    "planSME": "SME",
+    "planClinic": "Clinic / High-load",
+    "homePrice": "ZAR 2,500",
+    "smePrice": "ZAR 9,500",
+    "clinicPrice": "ZAR 22,000",
+    "homeBullets": [
+      "Load estimate + usage profile",
+      "System recommendation (inverter/battery/solar)",
+      "Budget band + risk notes",
+      "Installer questions checklist"
+    ],
+    "smeBullets": [
+      "Everything in Home",
+      "Business continuity logic",
+      "Peak load + critical circuits plan",
+      "ROI reasoning + procurement checklist"
+    ],
+    "clinicBullets": [
+      "Everything in SME",
+      "Higher redundancy scenarios",
+      "Critical-load heat-map template",
+      "Executive summary for stakeholders"
+    ]
+  },
+  "how": {
+    "title": "How it works",
+    "steps": [
+      {
+        "t": "Pay securely",
+        "d": "Checkout with PayFast (South Africa) and receive confirmation."
+      },
+      {
+        "t": "Answer the questionnaire",
+        "d": "Appliances, patterns, constraints, budget direction."
+      },
+      {
+        "t": "Report generation",
+        "d": "Structured analysis produces recommendation + budget band + ROI logic."
+      },
+      {
+        "t": "Delivery",
+        "d": "Email delivery. WhatsApp notification optional."
+      }
+    ]
+  },
+  "checkout": {
+    "title": "Secure checkout",
+    "subtitle": "PayFast (placeholder). After payment you complete the questionnaire.",
+    "payBtn": "Proceed to PayFast"
+  },
+  "success": {
+    "title": "Payment successful",
+    "subtitle": "Next step: complete the questionnaire to generate your report.",
+    "go": "Start questionnaire"
+  },
+  "questionnaire": {
+    "title": "Energy Questionnaire",
+    "subtitle": "Answer honestly. The report depends on your inputs.",
+    "submit": "Submit questionnaire"
+  },
+  "report": {
+    "title": "Report preview",
+    "subtitle": "Preview format. Real reports generated after payment + questionnaire."
+  },
+  "testimonials": {
+    "title": "Testimonials",
+    "subtitle": "Early adopters share what clarity changed for them."
+  },
+  "partners": {
+    "title": "Resellers & Ambassadors",
+    "subtitle": "Earn commissions by introducing Energy Genius.",
+    "apply": "Apply to join"
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Questions? Partnerships? Write to us.",
+    "send": "Send message"
+  },
+  "legal": {
+    "title": "Legal",
+    "disclaimer": "Energy Genius provides educational advisory information only. Always consult qualified professionals for installation and compliance."
+  },
+  "common": {
+    "language": "Language"
+  }
+}
